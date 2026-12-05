@@ -1,0 +1,225 @@
+
+/* === GLOBAL STYLES === */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+/* MAIN HEADINGS */
+
+h1, h2, h3 {
+    color: #17365d;
+}
+
+
+/* === HEADER STYLES === */
+
+header {
+    background-color: #17365d;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: white;
+}
+
+
+/* === NAVIGATION STYLES === */
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    display: block;
+}
+
+nav ul li a:hover {
+    background-color: #f39c12;
+    color: #17365d;
+}
+
+
+/* === MAIN CONTENT STYLES === */
+
+main {
+    padding: 20px;
+}
+
+section, article {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+
+/* SQUARE BULLETS FOR QUESTION 3(a) */
+
+.square-list {
+    list-style-type: square;
+}
+
+
+/* === TABLE STYLES === */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+}
+
+.table-container{
+    overflow-x: auto;
+}
+
+caption {
+    font-size: 20px;
+    font-weight: bold;
+    padding: 12px;
+    color: #17365d;
+}
+
+table, th, td {
+    border: 1px solid #333333;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+@media screen and (max-width: 600px) {
+
+    table {
+        font-size: 12px;
+    }
+
+    th,
+    td {
+        padding: 5px;
+    }
+}
+
+/* TABLE HEADER */
+
+thead {
+    background-color: #17365d;
+    color: white;
+}
+
+th {
+    font-weight: bold;
+}
+
+/* ALTERNATING TABLE ROW COLOURS */
+
+tbody tr:nth-child(even) {
+    background-color: #e8eef5;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+
+/* === FOOTER STYLES === */
+
+footer {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer h3 {
+    color: white;
+}
+
+
+/* Help Desk form styling */
+
+form {
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+form label {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form select,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #999;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+form input[type="radio"],
+form input[type="checkbox"] {
+    margin: 10px 5px 10px 0;
+}
+
+form button,
+.button-link {
+    display: inline-block;
+    background-color: #17365d;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+form button:hover,
+.button-link:hover {
+    background-color: orange;
+    color: #17365d;
+}
+
+
+/* === EXAMINATION MALPRACTICE PAGE === */
+
+.malpractice-article {
+    background-color: #ffffff;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 5px;
+    line-height: 1.6;
+}
+
+.malpractice-article h2 {
+    color: #17365d;
+    margin-bottom: 15px;
+}
+
+.malpractice-article p {
+    margin-bottom: 15px;
+    text-align: justify;
+}

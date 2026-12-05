@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Desk | UNEB UACE 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>UNEB UACE 2026 Candidate Support Portal</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="timetable.html">Timetable</a></li>
+                <li><a href="helpdesk.html">Help Desk</a></li>
+                <li><a href="malpractice.html">Examination Guidelines</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Candidate and Parent Help Desk</h2>
+            <p>
+                Complete this form to send an enquiry about the
+                UACE 2026 examinations.
+            </p>
+
+            <form action="#" method="post">
+
+                <!-- Full name -->
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname"
+                       placeholder="Enter your full name" required>
+
+                <!-- Email address -->
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="example@email.com" required>
+
+                <!-- Telephone number -->
+                <label for="telephone">Telephone Number:</label>
+                <input type="tel" id="telephone" name="telephone"
+                       placeholder="Enter your telephone number" required>
+
+                <!-- SAMPLE INDEX NUMBER PATTERN:
+                 follows standard UNEB index number patterns -->
+                <label for="indexnumber">UACE Index Number:</label>
+                <input type="text" id="indexnumber" name="indexnumber"
+                       title="Enter index number"
+                       placeholder="Example: UXXXX/XXX" required>
+
+                <!-- District dropdown -->
+                <label for="district">District:</label>
+                <select id="district" name="district" required>
+                    <option value="">Select your district</option>
+                    <option value="Kampala">Kampala</option>
+                    <option value="Wakiso">Wakiso</option>
+                    <option value="Gulu">Gulu</option>
+                    <option value="Mbarara">Mbarara</option>
+                    <option value="Jinja">Jinja</option>
+                    <option value="Mbale">Mbale</option>
+                </select>
+
+                <!-- Person type: choose one -->
+                <p>Who are you?</p>
+
+                <input type="radio" id="candidate" name="person"
+                       value="Candidate" required>
+                <label for="candidate">Candidate</label>
+
+                <input type="radio" id="parent" name="person"
+                       value="Parent">
+                <label for="parent">Parent</label>
+
+                <input type="radio" id="school" name="person"
+                       value="School">
+                <label for="school">School</label>
+
+                <!-- Enquiry topics: choose one or more -->
+                <p>What is your enquiry about?</p>
+
+                <input type="checkbox" id="timetable" name="topic[]"
+                       value="Timetable">
+                <label for="timetable">Examination timetable</label>
+
+                <input type="checkbox" id="requirements" name="topic[]"
+                       value="Examination requirements">
+                <label for="requirements">Examination requirements</label>
+
+                <input type="checkbox" id="malpractice" name="topic[]"
+                       value="Malpractice">
+                <label for="malpractice">Reporting malpractice</label>
+
+                <input type="checkbox" id="results" name="topic[]"
+                       value="Results">
+                <label for="results">Examination results</label>
+
+                <input type="checkbox" id="other" name="topic[]"
+                       value="Other">
+                <label for="other">Other enquiry</label>
+
+                <!-- Message -->
+                 <p><label for="message">Your Message:</label></p>
+               
+                <textarea id="message" name="message" rows="5"
+                          placeholder="Type your enquiry here..."
+                          required></textarea>
+
+                <!-- Submit -->
+                <button type="submit">Submit Enquiry</button>
+
+            </form>
+
+            <!-- External UNEB website -->
+            <p>
+                <a class="button-link"
+                   href="https://uneb.ac.ug"
+                   target="_blank"
+                   rel="noopener noreferrer">UNEB SITE
+                </a>
+            </p>
+        </section>
+    </main>
+
+<!-- FOOTER -->
+    <footer>
+        <h3>Contact Us</h3>
+
+        <p>Email: support@uneb.ac.ug</p>
+
+        <p>Telephone: +256 414 289397</p>
+
+        <p>Physical Address: Ntinda, Kampala, Uganda </p>
+
+        <p>
+            &copy; 2026 UNEB UACE Candidate Support Portal.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
